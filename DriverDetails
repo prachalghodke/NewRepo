@@ -1,0 +1,4 @@
+Spring.DataSource.driver-class-name=oracle.jdbc.driver.OracleDriver
+Spring.DataSource.Url=jdbc:oracle:thin:@localhost:orcle:1521
+Spring.DataSource.username=system
+Spring.DataSource.password=Prachal8280
